@@ -1,0 +1,15 @@
+spring:
+  profiles:
+    active: prod
+  application:
+    name: July25
+
+server:
+  port: 8081
+
+team:
+  team1: 'India'
+  team2: 'England'
+
+
+

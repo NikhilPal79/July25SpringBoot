@@ -1,0 +1,9 @@
+team:
+  team1: 'India'
+  team2: 'England'
+
+employee:
+  fistName: 'Nikhil'
+  lastName: 'Pal'
+  email: 'Nikhil@gmail.com'
+  salary: '50000'
